@@ -51,13 +51,31 @@ This project was developed for **SDS307 Modern Regression Analysis** (SDU Univer
 
 ---
 
+## Repository Structure
+
+```
+student-dropout-prediction/
+├── README.md
+├── HW2_Belgibek_Dana.py    # full analysis: preprocessing, models, metrics, figures
+└── HW2_Belgibek_Dana.pdf   # written report
+```
+
+---
+
 ## How to Run
 
 1. Download `data.csv` from the [UCI Repository](https://archive.ics.uci.edu/dataset/697) and place it in the same folder as the script.
-2. Install dependencies and run:
-Notes
-Developed as part of SDS307 Modern Regression Analysis at SDU University. 
-Author: Dana Belgibek
+2. Install the dependencies and run the script:
+
 ```bash
 pip install pandas numpy matplotlib scikit-learn
 python HW2_Belgibek_Dana.py
+```
+
+---
+
+## Notes
+
+Developed as part of **SDS307 Modern Regression Analysis** at SDU University.
+
+**Author:** Dana Belgibek
